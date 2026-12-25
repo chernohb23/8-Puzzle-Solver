@@ -9,7 +9,7 @@ public class Bah {
     // 8 0 4
     // 7 6 5
 
-    public static void main(String[] args) {
+    static void main() {
         Scanner sc = new Scanner(System.in);
 
         int option;
